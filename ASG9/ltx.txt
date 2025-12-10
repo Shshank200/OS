@@ -1,0 +1,167 @@
+\documentclass{article}
+\usepackage{scimisc-cv}
+
+\title{}
+\author{}
+\date{}
+\usepackage{xcolor}
+\definecolor{blue(pigment)}{rgb}{0.2, 0.2, 0.6}
+
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{fontawesome5}
+\usepackage{iftex} % check if engine is pdflatex, xetex or luatex
+
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    % \usepackage[T1]{fontenc} % this breaks sb2nov
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+
+\titlespacing*{\section}
+{0pt}{.2ex}{.2ex}
+
+
+
+%% These are custom commands defined in scimisc-cv.sty
+\cvname{Anmol Soni}
+\cvpersonalinfo{
+    \textbf{Major}: Mathematics and Computing 
+    \cvinfosep 
+    \faPhone\hspace{0.13cm}+91 7000631540 
+    \cvinfosep
+    \faEnvelope\hspace{0.13cm}anmolsoni5304@gmail.com
+    \cvinfosep
+    \href{https://github.com/Anmol-Soni-53}{\faGithub\hspace{0.13cm}Anmol-Soni-53}
+    \cvinfosep
+    \href{https://www.linkedin.com/in/anmol-soni-a98484252/}{\faLinkedin\hspace{0.13cm}Anmol Soni}
+}
+
+
+\begin{document}
+
+% \maketitle %% This is LaTeX's default title constructed from \title,\author,\date
+
+\makecvtitle %% This is a custom command constructing the CV title from \cvname, \cvpersonalinfo
+
+\vspace{-2.1em}
+\textcolor{blue(pigment)}{\section{Education}}
+
+\begin{center}
+{
+\begin{tabularx}{\textwidth}{|c|>{\centering\arraybackslash}X|>{\centering\arraybackslash}X|c|} 
+\hline
+
+  \textbf{Year}  &  \textbf{Degree/Exam} & \textbf{Institute} & \textbf{CGPA/Marks} \\ [3.0pt]
+ \hline
+  2026 & 4YRS B.S  & Indian Institute of Technology Kharagpur & 9.15/10 \\ [3.0pt]
+ \hline
+  2021 & AISSCE (CBSE) & Delhi Public School, Jabalpur  & 90\%  \\ [3.0pt]
+ \hline
+
+ 
+\end{tabularx}}
+\end{center}
+
+
+% \textcolor{blue(pigment)}{\section{Upcoming Roles}}
+% \vspace{.2cm}
+
+% \paragraph{\ D.E. Shaw India | Technology Developer Intern }[May'25]
+
+\textcolor{blue(pigment)}{\section{Competitions}}
+\vspace{.2cm}
+
+\cvsubsection{Inter-IIT Tech Meet 13.0 }[Nov'24 - Dec’24]
+
+\begin{itemize}
+\item Member of Gold winning team for \textbf{Next-Gen Team Builder with Predictive AI by Dream11} during InterIIT Tech Meet
+\item Developed a full-stack app with \textbf{React}, Redux, \textbf{FastAPI}, PostgreSQL,containerized with \textbf{Docker} and deployed on \textbf{AWS EC2}
+\item Optimized query performance with \textbf{Redis caching}, achieving a \textbf{90\%} reduction in response times for high-frequency requests
+\item Accelerated \textbf{AI-driven video processing pipeline} by leveraging \textbf{multiprocessing}, achieving a \textbf{60\%} reduction in processing time 
+\end{itemize} 
+\cvsubsection{\href{https://github.com/rkhall-iitkgp/mflix-platform}{Movie Streaming Site | Open Soft | General Championship}}[Feb'24 - March'24]
+
+\begin{itemize}
+\item  Developed a frontend application using \textbf{NextJS} and \textbf{Mantine UI} for a movie streaming application for both Users and Admin
+\item  Implemented secure user authentication and authorization using \textbf{OAuth2}, \textbf{JWT}, and Role-Based Access Control
+\item  Engineered \textbf{REST API} endpoints using \textbf{NodeJS} and \textbf{ExpressJS}, supporting efficient data management and communication
+\item  Developed video playback with \textbf{HLS} for adaptive streaming, including resolution settings and playback speed controls
+\end{itemize} 
+
+
+\vspace{-0.05cm} 
+
+
+
+\textcolor{blue(pigment)}{\section{Projects}}
+\vspace{.2cm}
+
+
+\cvsubsection{\href{https://github.com/Anmol-Soni-53/RubicksCubeSolver}{Rubik's Cube Solver - Korf's IDA * Algorithm}}[May'24 - June’24]
+\begin{itemize}
+\item Developed a Rubik's Cube model as a \textbf{BitBoard}, using \textbf{Bitmasking}, \textbf{OOPS} concepts, and Data Structures in C++
+\item Successfully attained a search depth of 6 out of a theoretical maximum of 20 utilizing DFS, BFS, and IDDFS algorithms
+\item Implemented the \textbf{IDA* algorithm} to ensure a solution within \textbf{15} moves, achieving a maximum solve time of \textbf{10} seconds
+\item Generated a heuristic database using \textbf{BFS}, stored in an array utilizing a \textbf{permutation indexer} to support the IDA* algorithm
+
+\end{itemize} 
+
+\cvsubsection{\href{https://github.com/Kharagpur-Data-Analytics-Group/KDAG-Website}{Discussion Forum | Kharagpur Data Analytics Group}}[Jan'24 - Feb’24]
+
+\begin{itemize}
+\item Conceptualized and developed a specialized online forum for KDAG, dedicated to Data Science and Machine Learning topics
+\item Designed and implemented \textbf{RESTful API} endpoints using Flask to manage user authentication, post creation, and replies
+\item Created a \textbf{structured data model} to support posts and nested replies, effectively managing hierarchical comment threads
+\item Enhanced forum efficiency by utilizing \textbf{MongoDB} to manage user profiles, posts, comments, and \textbf{Base64} image handling
+
+\end{itemize} 
+
+
+
+\textcolor{blue(pigment)}{\section{Awards and Achievements}}
+\vspace{.2cm}
+\begin{itemize}
+\item  Secured an All India Rank \textbf{1150} (CRL) in the Joint Entrance Examination (JEE) \textbf{Mains} out of 10 lakh registered students
+\item Secured an All India Rank \textbf{1300} (CRL) in the Joint Entrance Examination (JEE) \textbf{Advanced} out of 160,000 registered students
+\item Achieved a peak rating of \textbf{1601} and the title of \textbf{Expert} on Codeforces (coding platform), under the handle:  \textbf{\Tyrant\}
+\item Achieved a peak rating of \textbf{1786} and earned the title of \textbf{3-star} on CodeChef (coding platform) under the handle: \textbf{anmol\_soni53}
+\item Secured a global rank of \textbf{315} in \textbf{Codeforces Round 998} and \textbf{156} in \textbf{CodeChef Starters 135} among over \textbf{20,000+} participants.
+\item Qualified for \textbf{Meta Hacker Cup 2024} Round 2, securing a global rank of \textbf{1409} among 22,000+ participants.
+\item Recipient of the prestigious \textbf{INSPIRE} scholarship awarded by the Department of Science and Technology, Government of India.
+\end{itemize}
+
+
+\textcolor{blue(pigment)}{\section{SKILLS AND EXPERTISE}}
+\vspace{.2cm}
+\begin{itemize}
+    \item \textbf{Programming Languages - } C/C++, Javascript, Typescript, Python
+    \item \textbf{Frameworks \& Databases - } Node.js, React.js, FastAPI ,PostgreSQL, MongoDB, Redis
+    \item \textbf{Tools \& Platforms - } Linux, Git/GitHub, Docker
+\end{itemize}
+
+\textcolor{blue(pigment)}{\section{COURSEWORK INFORMATION}}
+\vspace{.2cm}
+\begin{itemize}
+    \item \textbf{Computer Science - } Programming and Data Structures ( Theory and Lab ) , Design and Analysis of Algorithms ( Theory and Lab) , Computer Organisation and Architecture ( Theory and Lab) , Theory of Computation      \item \textbf{Mathematics - } Advanced Calculus , Linear Algebra , Probability and Statistics , Theory of Partial Differential Equations ,
+Applied Computational Methods , Combinatorics and Graph Theory , Stochastic Processes and Applications
+\end{itemize}
+
+
+\textcolor{blue(pigment)}{\section{Positions of Responsibility}}
+\vspace{.1cm}
+
+\textbf{Student Member | Kharagpur Data Analytics Group (KDAG) | IIT Kharagpur }
+\vspace{-0.2cm}
+\begin{itemize}
+    \item Managed and maintained the official KDAG website, ensuring timely updates of information and the addition of new blogs
+     \item  Contributing to spreading \textbf{AI/ML} knowledge across India with a team of 30 machine learning enthusiasts from IIT Kharagpur
+    \item Contributed to the coordination of the Kharagpur Data Science Hackathon, attracting over \textbf{6,000+} registrations nationwide 
+
+\end{itemize}
+\end{document}

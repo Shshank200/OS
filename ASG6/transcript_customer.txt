@@ -1,0 +1,210 @@
+[11:00] Customer 1 arrives (count = 2)
+[11:00] Customer 3 arrives (count = 1)
+[11:00] Customer 2 arrives (count = 2)
+[11:00] Customer 5 arrives (count = 1)
+[11:00] Customer 4 arrives (count = 4)
+[11:00] Customer 6 arrives (count = 3)
+[11:00] Customer 7 arrives (count = 1)
+[11:01]        Customer 1: Order placed to Waiter U
+[11:01]        Customer 3: Order placed to Waiter V
+[11:01]        Customer 5: Order placed to Waiter X
+[11:01]        Customer 2: Order placed to Waiter W
+[11:01]        Customer 4: Order placed to Waiter Y
+[11:02]        Customer 6: Order placed to Waiter U
+[11:02]        Customer 7: Order placed to Waiter V
+[11:06]            Customer 3 gets food [Waiting time = 6]
+[11:08] Customer 8 arrives (count = 2)
+[11:09]        Customer 8: Order placed to Waiter W
+[11:11]            Customer 1 gets food [Waiting time = 11]
+[11:11]            Customer 5 gets food [Waiting time = 11]
+[11:14] Customer 9 arrives (count = 2)
+[11:15]        Customer 9: Order placed to Waiter X
+[11:21] Customer 10 arrives (count = 4)
+[11:21]            Customer 2 gets food [Waiting time = 21]
+[11:22]                    Customer 11 leaves (no empty table)
+[11:22]        Customer 10: Order placed to Waiter Y
+[11:30]                    Customer 13 leaves (no empty table)
+[11:30]                    Customer 12 leaves (no empty table)
+[11:31]            Customer 4 gets food [Waiting time = 31]
+[11:36]                Customer 3 finishes eating and leaves
+[11:36]            Customer 6 gets food [Waiting time = 36]
+[11:36]            Customer 7 gets food [Waiting time = 36]
+[11:38] Customer 14 arrives (count = 2)
+[11:39]        Customer 14: Order placed to Waiter U
+[11:41]                Customer 1 finishes eating and leaves
+[11:41]                Customer 5 finishes eating and leaves
+[11:42] Customer 15 arrives (count = 1)
+[11:43]        Customer 15: Order placed to Waiter V
+[11:46] Customer 16 arrives (count = 1)
+[11:46]            Customer 9 gets food [Waiting time = 32]
+[11:47]        Customer 16: Order placed to Waiter W
+[11:47]            Customer 8 gets food [Waiting time = 39]
+[11:49]                    Customer 17 leaves (no empty table)
+[11:51]                Customer 2 finishes eating and leaves
+[11:56]            Customer 14 gets food [Waiting time = 18]
+[11:57] Customer 18 arrives (count = 1)
+[11:58]        Customer 18: Order placed to Waiter X
+[12:00]                    Customer 19 leaves (no empty table)
+[12:01]                Customer 4 finishes eating and leaves
+[12:01]            Customer 15 gets food [Waiting time = 19]
+[12:02]                    Customer 21 leaves (no empty table)
+[12:02] Customer 20 arrives (count = 1)
+[12:03]        Customer 20: Order placed to Waiter Y
+[12:06]                    Customer 22 leaves (no empty table)
+[12:06]                Customer 6 finishes eating and leaves
+[12:06]                Customer 7 finishes eating and leaves
+[12:06]            Customer 10 gets food [Waiting time = 45]
+[12:06]            Customer 16 gets food [Waiting time = 20]
+[12:08] Customer 23 arrives (count = 1)
+[12:08]                    Customer 25 leaves (no empty table)
+[12:08] Customer 24 arrives (count = 2)
+[12:09]        Customer 23: Order placed to Waiter U
+[12:09]        Customer 24: Order placed to Waiter V
+[12:11]            Customer 18 gets food [Waiting time = 14]
+[12:11]            Customer 20 gets food [Waiting time = 9]
+[12:14]                    Customer 26 leaves (no empty table)
+[12:16]                Customer 9 finishes eating and leaves
+[12:16]            Customer 23 gets food [Waiting time = 8]
+[12:17]                Customer 8 finishes eating and leaves
+[12:21] Customer 27 arrives (count = 1)
+[12:21]            Customer 24 gets food [Waiting time = 13]
+[12:22]        Customer 27: Order placed to Waiter W
+[12:26]                Customer 14 finishes eating and leaves
+[12:27]            Customer 27 gets food [Waiting time = 6]
+[12:28] Customer 28 arrives (count = 2)
+[12:29]        Customer 28: Order placed to Waiter X
+[12:31]                Customer 15 finishes eating and leaves
+[12:33] Customer 29 arrives (count = 4)
+[12:34]        Customer 29: Order placed to Waiter Y
+[12:36] Customer 30 arrives (count = 1)
+[12:36]                Customer 10 finishes eating and leaves
+[12:36]                Customer 16 finishes eating and leaves
+[12:37]        Customer 30: Order placed to Waiter U
+[12:39]            Customer 28 gets food [Waiting time = 11]
+[12:40] Customer 31 arrives (count = 1)
+[12:41]                Customer 18 finishes eating and leaves
+[12:41]        Customer 31: Order placed to Waiter V
+[12:41]                Customer 20 finishes eating and leaves
+[12:44]            Customer 30 gets food [Waiting time = 8]
+[12:45] Customer 32 arrives (count = 1)
+[12:46]        Customer 32: Order placed to Waiter W
+[12:46]                Customer 23 finishes eating and leaves
+[12:49]            Customer 31 gets food [Waiting time = 9]
+[12:51]                Customer 24 finishes eating and leaves
+[12:54] Customer 33 arrives (count = 1)
+[12:54]            Customer 29 gets food [Waiting time = 21]
+[12:54]            Customer 32 gets food [Waiting time = 9]
+[12:55]        Customer 33: Order placed to Waiter X
+[12:57]                Customer 27 finishes eating and leaves
+[12:59] Customer 34 arrives (count = 1)
+[01:00]        Customer 34: Order placed to Waiter Y
+[01:00]            Customer 33 gets food [Waiting time = 6]
+[01:03] Customer 35 arrives (count = 1)
+[01:04]        Customer 35: Order placed to Waiter U
+[01:05]            Customer 34 gets food [Waiting time = 6]
+[01:06] Customer 36 arrives (count = 1)
+[01:07] Customer 37 arrives (count = 2)
+[01:07]        Customer 36: Order placed to Waiter V
+[01:08]        Customer 37: Order placed to Waiter W
+[01:09]                Customer 28 finishes eating and leaves
+[01:09]            Customer 35 gets food [Waiting time = 6]
+[01:12]            Customer 36 gets food [Waiting time = 6]
+[01:14]                Customer 30 finishes eating and leaves
+[01:16] Customer 38 arrives (count = 3)
+[01:17]        Customer 38: Order placed to Waiter X
+[01:19]            Customer 37 gets food [Waiting time = 12]
+[01:19]                Customer 31 finishes eating and leaves
+[01:20] Customer 39 arrives (count = 1)
+[01:21]        Customer 39: Order placed to Waiter Y
+[01:24]                Customer 29 finishes eating and leaves
+[01:24]                Customer 32 finishes eating and leaves
+[01:25] Customer 40 arrives (count = 1)
+[01:26]        Customer 40: Order placed to Waiter U
+[01:26]            Customer 39 gets food [Waiting time = 6]
+[01:30] Customer 41 arrives (count = 2)
+[01:30]                Customer 33 finishes eating and leaves
+[01:31]        Customer 41: Order placed to Waiter V
+[01:31]            Customer 40 gets food [Waiting time = 6]
+[01:32]            Customer 38 gets food [Waiting time = 16]
+[01:35]                Customer 34 finishes eating and leaves
+[01:35] Customer 42 arrives (count = 2)
+[01:36]        Customer 42: Order placed to Waiter W
+[01:39]                Customer 35 finishes eating and leaves
+[01:41]            Customer 41 gets food [Waiting time = 11]
+[01:42]                Customer 36 finishes eating and leaves
+[01:43] Customer 43 arrives (count = 2)
+[01:44]        Customer 43: Order placed to Waiter X
+[01:46]            Customer 42 gets food [Waiting time = 11]
+[01:49]                Customer 37 finishes eating and leaves
+[01:50] Customer 44 arrives (count = 1)
+[01:51]        Customer 44: Order placed to Waiter Y
+[01:54]            Customer 43 gets food [Waiting time = 11]
+[01:55] Customer 45 arrives (count = 4)
+[01:56]                Customer 39 finishes eating and leaves
+[01:56]        Customer 45: Order placed to Waiter U
+[01:56]            Customer 44 gets food [Waiting time = 6]
+[01:59] Customer 46 arrives (count = 1)
+[02:00]        Customer 46: Order placed to Waiter V
+[02:01]                Customer 40 finishes eating and leaves
+[02:02]                Customer 38 finishes eating and leaves
+[02:03] Customer 47 arrives (count = 1)
+[02:04]        Customer 47: Order placed to Waiter W
+[02:05]            Customer 46 gets food [Waiting time = 6]
+[02:07] Customer 48 arrives (count = 1)
+[02:08] Customer 49 arrives (count = 1)
+[02:08]        Customer 48: Order placed to Waiter X
+[02:09]        Customer 49: Order placed to Waiter Y
+[02:10]            Customer 47 gets food [Waiting time = 7]
+[02:11]                Customer 41 finishes eating and leaves
+[02:15] Customer 50 arrives (count = 1)
+[02:15]            Customer 48 gets food [Waiting time = 8]
+[02:16]                    Customer 52 leaves (no empty table)
+[02:16] Customer 51 arrives (count = 2)
+[02:16]        Customer 50: Order placed to Waiter U
+[02:16]                Customer 42 finishes eating and leaves
+[02:16]            Customer 45 gets food [Waiting time = 21]
+[02:17]        Customer 51: Order placed to Waiter V
+[02:19] Customer 53 arrives (count = 1)
+[02:20]        Customer 53: Order placed to Waiter W
+[02:20]            Customer 49 gets food [Waiting time = 12]
+[02:21]            Customer 50 gets food [Waiting time = 6]
+[02:24]                    Customer 54 leaves (no empty table)
+[02:24]                Customer 43 finishes eating and leaves
+[02:25]                    Customer 56 leaves (no empty table)
+[02:25] Customer 55 arrives (count = 1)
+[02:26]                    Customer 57 leaves (no empty table)
+[02:26]        Customer 55: Order placed to Waiter X
+[02:26]                Customer 44 finishes eating and leaves
+[02:26]            Customer 53 gets food [Waiting time = 7]
+[02:30]            Customer 51 gets food [Waiting time = 14]
+[02:31]            Customer 55 gets food [Waiting time = 6]
+[02:34] Customer 58 arrives (count = 2)
+[02:35]                Customer 46 finishes eating and leaves
+[02:35]        Customer 58: Order placed to Waiter Y
+[02:40]                Customer 47 finishes eating and leaves
+[02:41] Customer 59 arrives (count = 3)
+[02:42]        Customer 59: Order placed to Waiter U
+[02:45]                Customer 48 finishes eating and leaves
+[02:45]            Customer 58 gets food [Waiting time = 11]
+[02:46]                Customer 45 finishes eating and leaves
+[02:48] Customer 60 arrives (count = 1)
+[02:49]        Customer 60: Order placed to Waiter V
+[02:50]                Customer 49 finishes eating and leaves
+[02:51]                Customer 50 finishes eating and leaves
+[02:52] Customer 61 arrives (count = 4)
+[02:53]        Customer 61: Order placed to Waiter W
+[02:54]            Customer 60 gets food [Waiting time = 6]
+[02:56]                Customer 53 finishes eating and leaves
+[02:57]            Customer 59 gets food [Waiting time = 16]
+[03:00]                Customer 51 finishes eating and leaves
+[03:01]                    Customer 62 leaves (late arrival)
+[03:01]                Customer 55 finishes eating and leaves
+[03:02]                    Customer 63 leaves (late arrival)
+[03:08]                    Customer 64 leaves (late arrival)
+[03:14]            Customer 61 gets food [Waiting time = 22]
+[03:15]                Customer 58 finishes eating and leaves
+[03:16]                    Customer 65 leaves (late arrival)
+[03:24]                Customer 60 finishes eating and leaves
+[03:27]                Customer 59 finishes eating and leaves
+[03:44]                Customer 61 finishes eating and leaves
+$

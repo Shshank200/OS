@@ -1,0 +1,414 @@
+**** FCFS Scheduling ****
+0         : Starting
+0         : Process 1 joins ready queue upon arrival
+0         : Process 1 is scheduled to run for time 11
+11        : CPU goes idle
+91        : Process 2 joins ready queue upon arrival
+91        : Process 2 is scheduled to run for time 14
+105       : CPU goes idle
+126       : Process 1 joins ready queue after IO completion
+126       : Process 1 is scheduled to run for time 8
+134       : CPU goes idle
+234       : Process 2 joins ready queue after IO completion
+234       : Process 2 is scheduled to run for time 8
+242       : CPU goes idle
+278       : Process 1 joins ready queue after IO completion
+278       : Process 1 is scheduled to run for time 10
+288       : CPU goes idle
+326       : Process 2 joins ready queue after IO completion
+326       : Process 2 is scheduled to run for time 2
+328       : CPU goes idle
+399       : Process 1 joins ready queue after IO completion
+399       : Process 1 is scheduled to run for time 3
+402       : CPU goes idle
+459       : Process 2 joins ready queue after IO completion
+459       : Process 2 is scheduled to run for time 8
+467       : CPU goes idle
+493       : Process 3 joins ready queue upon arrival
+493       : Process 3 is scheduled to run for time 13
+506       : CPU goes idle
+511       : Process 1 joins ready queue after IO completion
+511       : Process 1 is scheduled to run for time 12
+523       : CPU goes idle
+599       : Process 1 joins ready queue after IO completion
+599       : Process 1 is scheduled to run for time 5
+604       : CPU goes idle
+644       : Process 3 joins ready queue after IO completion
+644       : Process 3 is scheduled to run for time 1
+645       : CPU goes idle
+653       : Process 2 joins ready queue after IO completion
+653       : Process 2 is scheduled to run for time 15
+668       : CPU goes idle
+705       : Process 3 joins ready queue after IO completion
+705       : Process 3 is scheduled to run for time 1
+706       : CPU goes idle
+735       : Process 2 joins ready queue after IO completion
+735       : Process 2 is scheduled to run for time 4
+739       : Process      2 exits. Turnaround time =  648 (100%), Wait time = 0
+739       : CPU goes idle
+774       : Process 1 joins ready queue after IO completion
+774       : Process 1 is scheduled to run for time 9
+783       : Process      1 exits. Turnaround time =  783 (100%), Wait time = 0
+783       : CPU goes idle
+796       : Process 4 joins ready queue upon arrival
+796       : Process 4 is scheduled to run for time 4
+800       : CPU goes idle
+840       : Process 3 joins ready queue after IO completion
+840       : Process 3 is scheduled to run for time 9
+849       : CPU goes idle
+891       : Process 4 joins ready queue after IO completion
+891       : Process 4 is scheduled to run for time 12
+903       : CPU goes idle
+913       : Process 3 joins ready queue after IO completion
+913       : Process 3 is scheduled to run for time 9
+922       : CPU goes idle
+978       : Process 5 joins ready queue upon arrival
+978       : Process 5 is scheduled to run for time 170
+1037      : Process 4 joins ready queue after IO completion
+1098      : Process 3 joins ready queue after IO completion
+1116      : Process 6 joins ready queue upon arrival
+1148      : Process 4 is scheduled to run for time 13
+1161      : Process 3 is scheduled to run for time 5
+1166      : Process 6 is scheduled to run for time 14
+1180      : CPU goes idle
+1212      : Process 4 joins ready queue after IO completion
+1212      : Process 4 is scheduled to run for time 7
+1216      : Process 3 joins ready queue after IO completion
+1219      : Process 3 is scheduled to run for time 6
+1225      : CPU goes idle
+1233      : Process 6 joins ready queue after IO completion
+1233      : Process 6 is scheduled to run for time 4
+1237      : CPU goes idle
+1238      : Process 5 joins ready queue after IO completion
+1238      : Process 5 is scheduled to run for time 227
+1302      : Process 6 joins ready queue after IO completion
+1337      : Process 4 joins ready queue after IO completion
+1347      : Process 7 joins ready queue upon arrival
+1369      : Process 3 joins ready queue after IO completion
+1465      : Process 6 is scheduled to run for time 7
+1472      : Process 4 is scheduled to run for time 3
+1475      : Process 7 is scheduled to run for time 15
+1490      : Process 3 is scheduled to run for time 5
+1495      : CPU goes idle
+1537      : Process 5 joins ready queue after IO completion
+1537      : Process 5 is scheduled to run for time 165
+1547      : Process 4 joins ready queue after IO completion
+1552      : Process 6 joins ready queue after IO completion
+1559      : Process 7 joins ready queue after IO completion
+1683      : Process 8 joins ready queue upon arrival
+1693      : Process 3 joins ready queue after IO completion
+1702      : Process 4 is scheduled to run for time 11
+1713      : Process 6 is scheduled to run for time 8
+1721      : Process 7 is scheduled to run for time 5
+1726      : Process 8 is scheduled to run for time 12
+1738      : Process 3 is scheduled to run for time 14
+1752      : Process      3 exits. Turnaround time = 1259 (123%), Wait time = 232
+1752      : CPU goes idle
+1774      : Process 9 joins ready queue upon arrival
+1774      : Process 9 is scheduled to run for time 14
+1788      : CPU goes idle
+1793      : Process 4 joins ready queue after IO completion
+1793      : Process 4 is scheduled to run for time 5
+1798      : CPU goes idle
+1812      : Process 7 joins ready queue after IO completion
+1812      : Process 7 is scheduled to run for time 6
+1818      : CPU goes idle
+1829      : Process 6 joins ready queue after IO completion
+1829      : Process 6 is scheduled to run for time 12
+1841      : CPU goes idle
+1881      : Process 5 joins ready queue after IO completion
+1881      : Process 5 is scheduled to run for time 207
+1923      : Process 8 joins ready queue after IO completion
+1954      : Process 9 joins ready queue after IO completion
+1972      : Process 4 joins ready queue after IO completion
+1978      : Process 7 joins ready queue after IO completion
+2037      : Process 6 joins ready queue after IO completion
+2088      : Process 8 is scheduled to run for time 5
+2093      : Process 9 is scheduled to run for time 8
+2101      : Process 4 is scheduled to run for time 3
+2104      : Process 7 is scheduled to run for time 4
+2108      : Process 6 is scheduled to run for time 12
+2120      : CPU goes idle
+2172      : Process 10 joins ready queue upon arrival
+2172      : Process 10 is scheduled to run for time 11
+2176      : Process 9 joins ready queue after IO completion
+2183      : Process 9 is scheduled to run for time 11
+2186      : Process 5 joins ready queue after IO completion
+2193      : Process 8 joins ready queue after IO completion
+2194      : Process 5 is scheduled to run for time 113
+2247      : Process 7 joins ready queue after IO completion
+2249      : Process 11 joins ready queue upon arrival
+2265      : Process 6 joins ready queue after IO completion
+2269      : Process 9 joins ready queue after IO completion
+2294      : Process 4 joins ready queue after IO completion
+2307      : Process 8 is scheduled to run for time 10
+2317      : Process 7 is scheduled to run for time 11
+2328      : Process 11 is scheduled to run for time 12
+2340      : Process 10 joins ready queue after IO completion
+2340      : Process 6 is scheduled to run for time 2
+2342      : Process 9 is scheduled to run for time 8
+2350      : Process 4 is scheduled to run for time 13
+2363      : Process      4 exits. Turnaround time = 1567 (160%), Wait time = 586
+2363      : Process 10 is scheduled to run for time 13
+2376      : CPU goes idle
+2419      : Process 9 joins ready queue after IO completion
+2419      : Process 9 is scheduled to run for time 15
+2434      : CPU goes idle
+2448      : Process 5 joins ready queue after IO completion
+2448      : Process 5 is scheduled to run for time 140
+2462      : Process 7 joins ready queue after IO completion
+2464      : Process 8 joins ready queue after IO completion
+2468      : Process 10 joins ready queue after IO completion
+2478      : Process 6 joins ready queue after IO completion
+2486      : Process 9 joins ready queue after IO completion
+2504      : Process 11 joins ready queue after IO completion
+2588      : Process      5 exits. Turnaround time = 1610 (100%), Wait time = 8
+2588      : Process 7 is scheduled to run for time 10
+2598      : Process      7 exits. Turnaround time = 1251 (196%), Wait time = 612
+2598      : Process 8 is scheduled to run for time 6
+2604      : Process 10 is scheduled to run for time 14
+2618      : Process 6 is scheduled to run for time 2
+2620      : Process 9 is scheduled to run for time 2
+2622      : Process 11 is scheduled to run for time 3
+2625      : CPU goes idle
+2674      : Process 12 joins ready queue upon arrival
+2674      : Process 12 is scheduled to run for time 5
+2679      : CPU goes idle
+2730      : Process 11 joins ready queue after IO completion
+2730      : Process 11 is scheduled to run for time 15
+2745      : CPU goes idle
+2750      : Process 9 joins ready queue after IO completion
+2750      : Process 9 is scheduled to run for time 10
+2751      : Process 12 joins ready queue after IO completion
+2760      : Process      9 exits. Turnaround time =  986 (156%), Wait time = 353
+2760      : Process 12 is scheduled to run for time 8
+2766      : Process 8 joins ready queue after IO completion
+2768      : Process 8 is scheduled to run for time 3
+2771      : Process      8 exits. Turnaround time = 1088 (173%), Wait time = 458
+2771      : CPU goes idle
+2773      : Process 10 joins ready queue after IO completion
+2773      : Process 10 is scheduled to run for time 14
+2787      : CPU goes idle
+2805      : Process 6 joins ready queue after IO completion
+2805      : Process 6 is scheduled to run for time 7
+2812      : CPU goes idle
+2864      : Process 11 joins ready queue after IO completion
+2864      : Process 11 is scheduled to run for time 15
+2879      : CPU goes idle
+2884      : Process 13 joins ready queue upon arrival
+2884      : Process 13 is scheduled to run for time 5
+2889      : CPU goes idle
+2892      : Process 12 joins ready queue after IO completion
+2892      : Process 12 is scheduled to run for time 15
+2905      : Process 10 joins ready queue after IO completion
+2907      : Process 10 is scheduled to run for time 9
+2916      : CPU goes idle
+2977      : Process 11 joins ready queue after IO completion
+2977      : Process 11 is scheduled to run for time 14
+2991      : CPU goes idle
+2993      : Process 6 joins ready queue after IO completion
+2993      : Process 6 is scheduled to run for time 1
+2994      : Process      6 exits. Turnaround time = 1878 (154%), Wait time = 660
+2994      : CPU goes idle
+2995      : Process 13 joins ready queue after IO completion
+2995      : Process 13 is scheduled to run for time 2
+2997      : CPU goes idle
+2998      : Process 14 joins ready queue upon arrival
+2998      : Process 14 is scheduled to run for time 5
+3003      : CPU goes idle
+3052      : Process 10 joins ready queue after IO completion
+3052      : Process 10 is scheduled to run for time 10
+3062      : CPU goes idle
+3082      : Process 12 joins ready queue after IO completion
+3082      : Process 12 is scheduled to run for time 7
+3089      : CPU goes idle
+3093      : Process 11 joins ready queue after IO completion
+3093      : Process 11 is scheduled to run for time 7
+3094      : Process 13 joins ready queue after IO completion
+3100      : Process 13 is scheduled to run for time 10
+3110      : CPU goes idle
+3133      : Process 14 joins ready queue after IO completion
+3133      : Process 14 is scheduled to run for time 1
+3134      : CPU goes idle
+3157      : Process 11 joins ready queue after IO completion
+3157      : Process 11 is scheduled to run for time 12
+3169      : CPU goes idle
+3192      : Process 10 joins ready queue after IO completion
+3192      : Process 10 is scheduled to run for time 2
+3194      : Process     10 exits. Turnaround time = 1022 (119%), Wait time = 161
+3194      : CPU goes idle
+3222      : Process 15 joins ready queue upon arrival
+3222      : Process 15 is scheduled to run for time 15
+3224      : Process 12 joins ready queue after IO completion
+3237      : Process 12 is scheduled to run for time 11
+3248      : CPU goes idle
+3284      : Process 14 joins ready queue after IO completion
+3284      : Process 14 is scheduled to run for time 3
+3287      : CPU goes idle
+3296      : Process 13 joins ready queue after IO completion
+3296      : Process 13 is scheduled to run for time 8
+3304      : Process     13 exits. Turnaround time =  420 (101%), Wait time = 6
+3304      : CPU goes idle
+3337      : Process 15 joins ready queue after IO completion
+3337      : Process 15 is scheduled to run for time 11
+3348      : CPU goes idle
+3353      : Process 11 joins ready queue after IO completion
+3353      : Process 11 is scheduled to run for time 15
+3368      : CPU goes idle
+3385      : Process 12 joins ready queue after IO completion
+3385      : Process 12 is scheduled to run for time 3
+3388      : CPU goes idle
+3433      : Process 15 joins ready queue after IO completion
+3433      : Process 15 is scheduled to run for time 6
+3439      : CPU goes idle
+3457      : Process 11 joins ready queue after IO completion
+3457      : Process 11 is scheduled to run for time 7
+3464      : Process     11 exits. Turnaround time = 1215 (119%), Wait time = 197
+3464      : CPU goes idle
+3469      : Process 12 joins ready queue after IO completion
+3469      : Process 12 is scheduled to run for time 7
+3476      : CPU goes idle
+3477      : Process 14 joins ready queue after IO completion
+3477      : Process 14 is scheduled to run for time 5
+3482      : CPU goes idle
+3531      : Process 15 joins ready queue after IO completion
+3531      : Process 15 is scheduled to run for time 15
+3533      : Process 14 joins ready queue after IO completion
+3546      : Process 14 is scheduled to run for time 1
+3547      : CPU goes idle
+3587      : Process 16 joins ready queue upon arrival
+3587      : Process 16 is scheduled to run for time 3
+3590      : CPU goes idle
+3615      : Process 14 joins ready queue after IO completion
+3615      : Process 14 is scheduled to run for time 15
+3625      : Process 15 joins ready queue after IO completion
+3630      : Process 15 is scheduled to run for time 2
+3632      : CPU goes idle
+3637      : Process 12 joins ready queue after IO completion
+3637      : Process 12 is scheduled to run for time 14
+3651      : CPU goes idle
+3686      : Process 14 joins ready queue after IO completion
+3686      : Process 14 is scheduled to run for time 14
+3700      : CPU goes idle
+3724      : Process 17 joins ready queue upon arrival
+3724      : Process 17 is scheduled to run for time 6
+3730      : CPU goes idle
+3737      : Process 12 joins ready queue after IO completion
+3737      : Process 12 is scheduled to run for time 13
+3746      : Process 16 joins ready queue after IO completion
+3750      : Process     12 exits. Turnaround time = 1076 (102%), Wait time = 22
+3750      : Process 16 is scheduled to run for time 7
+3756      : Process 15 joins ready queue after IO completion
+3757      : Process 15 is scheduled to run for time 9
+3761      : Process 18 joins ready queue upon arrival
+3766      : Process 18 is scheduled to run for time 14
+3780      : CPU goes idle
+3836      : Process 15 joins ready queue after IO completion
+3836      : Process 15 is scheduled to run for time 8
+3844      : CPU goes idle
+3876      : Process 18 joins ready queue after IO completion
+3876      : Process 18 is scheduled to run for time 10
+3886      : Process 14 joins ready queue after IO completion
+3886      : Process 14 is scheduled to run for time 14
+3891      : Process 17 joins ready queue after IO completion
+3900      : Process 17 is scheduled to run for time 11
+3907      : Process 16 joins ready queue after IO completion
+3911      : Process 16 is scheduled to run for time 7
+3918      : CPU goes idle
+3958      : Process 19 joins ready queue upon arrival
+3958      : Process 19 is scheduled to run for time 14
+3968      : Process 15 joins ready queue after IO completion
+3972      : Process 15 is scheduled to run for time 2
+3974      : CPU goes idle
+4019      : Process 18 joins ready queue after IO completion
+4019      : Process 18 is scheduled to run for time 8
+4027      : Process 15 joins ready queue after IO completion
+4027      : Process 15 is scheduled to run for time 1
+4028      : CPU goes idle
+4065      : Process 16 joins ready queue after IO completion
+4065      : Process 16 is scheduled to run for time 11
+4076      : CPU goes idle
+4085      : Process 14 joins ready queue after IO completion
+4085      : Process 14 is scheduled to run for time 12
+4097      : Process 17 joins ready queue after IO completion
+4097      : Process     14 exits. Turnaround time = 1099 (101%), Wait time = 13
+4097      : Process 17 is scheduled to run for time 9
+4102      : Process 18 joins ready queue after IO completion
+4106      : Process 18 is scheduled to run for time 8
+4114      : CPU goes idle
+4120      : Process 15 joins ready queue after IO completion
+4120      : Process 15 is scheduled to run for time 14
+4134      : Process     15 exits. Turnaround time =  912 (101%), Wait time = 10
+4134      : CPU goes idle
+4158      : Process 19 joins ready queue after IO completion
+4158      : Process 19 is scheduled to run for time 4
+4159      : Process 17 joins ready queue after IO completion
+4162      : Process 17 is scheduled to run for time 15
+4177      : CPU goes idle
+4203      : Process 16 joins ready queue after IO completion
+4203      : Process 16 is scheduled to run for time 3
+4206      : CPU goes idle
+4250      : Process 18 joins ready queue after IO completion
+4250      : Process 18 is scheduled to run for time 1
+4251      : CPU goes idle
+4283      : Process 16 joins ready queue after IO completion
+4283      : Process 16 is scheduled to run for time 11
+4294      : CPU goes idle
+4307      : Process 19 joins ready queue after IO completion
+4307      : Process 19 is scheduled to run for time 14
+4321      : CPU goes idle
+4326      : Process 17 joins ready queue after IO completion
+4326      : Process 17 is scheduled to run for time 3
+4329      : Process     17 exits. Turnaround time =  605 (102%), Wait time = 12
+4329      : CPU goes idle
+4335      : Process 20 joins ready queue upon arrival
+4335      : Process 20 is scheduled to run for time 280
+4396      : Process 16 joins ready queue after IO completion
+4413      : Process 19 joins ready queue after IO completion
+4424      : Process 18 joins ready queue after IO completion
+4615      : Process 16 is scheduled to run for time 14
+4629      : Process     16 exits. Turnaround time = 1042 (128%), Wait time = 227
+4629      : Process 19 is scheduled to run for time 9
+4638      : Process 18 is scheduled to run for time 5
+4643      : CPU goes idle
+4707      : Process 18 joins ready queue after IO completion
+4707      : Process 18 is scheduled to run for time 13
+4720      : CPU goes idle
+4731      : Process 20 joins ready queue after IO completion
+4731      : Process 20 is scheduled to run for time 221
+4833      : Process 19 joins ready queue after IO completion
+4908      : Process 18 joins ready queue after IO completion
+4952      : Process 19 is scheduled to run for time 9
+4961      : Process 18 is scheduled to run for time 8
+4969      : CPU goes idle
+5042      : Process 19 joins ready queue after IO completion
+5042      : Process 19 is scheduled to run for time 10
+5052      : CPU goes idle
+5076      : Process 18 joins ready queue after IO completion
+5076      : Process 18 is scheduled to run for time 15
+5091      : Process     18 exits. Turnaround time = 1330 (126%), Wait time = 276
+5091      : CPU goes idle
+5094      : Process 20 joins ready queue after IO completion
+5094      : Process 20 is scheduled to run for time 147
+5206      : Process 19 joins ready queue after IO completion
+5241      : Process 19 is scheduled to run for time 7
+5248      : Process     19 exits. Turnaround time = 1290 (140%), Wait time = 370
+5248      : CPU goes idle
+5311      : Process 20 joins ready queue after IO completion
+5311      : Process 20 is scheduled to run for time 175
+5486      : CPU goes idle
+5567      : Process 20 joins ready queue after IO completion
+5567      : Process 20 is scheduled to run for time 134
+5701      : CPU goes idle
+5770      : Process 20 joins ready queue after IO completion
+5770      : Process 20 is scheduled to run for time 190
+5960      : CPU goes idle
+6071      : Process 20 joins ready queue after IO completion
+6071      : Process 20 is scheduled to run for time 237
+6308      : Process     20 exits. Turnaround time = 1973 (100%), Wait time = 0
+6308      : CPU goes idle
+
+Average wait time = 210.15
+Total turnaround time = 6308
+CPU idle time = 2752
+CPU utilization = 56.37%

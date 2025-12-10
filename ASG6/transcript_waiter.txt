@@ -1,0 +1,107 @@
+[11:00]             Waiter X is ready
+[11:00]    Waiter V is ready
+[11:00]  Waiter U is ready
+[11:00]         Waiter W is ready
+[11:00]                 Waiter Y is ready
+[11:01] Waiter U: Placing order for Customer 1 (count = 2)
+[11:01]   Waiter V: Placing order for Customer 3 (count = 1)
+[11:01]            Waiter X: Placing order for Customer 5 (count = 1)
+[11:01]        Waiter W: Placing order for Customer 2 (count = 2)
+[11:01]                Waiter Y: Placing order for Customer 4 (count = 4)
+[11:02] Waiter U: Placing order for Customer 6 (count = 3)
+[11:02]   Waiter V: Placing order for Customer 7 (count = 1)
+[11:06]   Waiter V: Serving food to customer 3
+[11:09]        Waiter W: Placing order for Customer 8 (count = 2)
+[11:11] Waiter U: Serving food to customer 1
+[11:11]            Waiter X: Serving food to customer 5
+[11:15]            Waiter X: Placing order for Customer 9 (count = 2)
+[11:21]        Waiter W: Serving food to customer 2
+[11:22]                Waiter Y: Placing order for Customer 10 (count = 4)
+[11:31]                Waiter Y: Serving food to customer 4
+[11:36] Waiter U: Serving food to customer 6
+[11:36]   Waiter V: Serving food to customer 7
+[11:39] Waiter U: Placing order for Customer 14 (count = 2)
+[11:43]   Waiter V: Placing order for Customer 15 (count = 1)
+[11:46]            Waiter X: Serving food to customer 9
+[11:47]        Waiter W: Placing order for Customer 16 (count = 1)
+[11:47]        Waiter W: Serving food to customer 8
+[11:56] Waiter U: Serving food to customer 14
+[11:58]            Waiter X: Placing order for Customer 18 (count = 1)
+[12:01]   Waiter V: Serving food to customer 15
+[12:03]                Waiter Y: Placing order for Customer 20 (count = 1)
+[12:06]                Waiter Y: Serving food to customer 10
+[12:06]        Waiter W: Serving food to customer 16
+[12:09] Waiter U: Placing order for Customer 23 (count = 1)
+[12:09]   Waiter V: Placing order for Customer 24 (count = 2)
+[12:11]            Waiter X: Serving food to customer 18
+[12:11]                Waiter Y: Serving food to customer 20
+[12:16] Waiter U: Serving food to customer 23
+[12:21]   Waiter V: Serving food to customer 24
+[12:22]        Waiter W: Placing order for Customer 27 (count = 1)
+[12:27]        Waiter W: Serving food to customer 27
+[12:29]            Waiter X: Placing order for Customer 28 (count = 2)
+[12:34]                Waiter Y: Placing order for Customer 29 (count = 4)
+[12:37] Waiter U: Placing order for Customer 30 (count = 1)
+[12:39]            Waiter X: Serving food to customer 28
+[12:41]   Waiter V: Placing order for Customer 31 (count = 1)
+[12:44] Waiter U: Serving food to customer 30
+[12:46]        Waiter W: Placing order for Customer 32 (count = 1)
+[12:49]   Waiter V: Serving food to customer 31
+[12:54]                Waiter Y: Serving food to customer 29
+[12:54]        Waiter W: Serving food to customer 32
+[12:55]            Waiter X: Placing order for Customer 33 (count = 1)
+[01:00]                Waiter Y: Placing order for Customer 34 (count = 1)
+[01:00]            Waiter X: Serving food to customer 33
+[01:04] Waiter U: Placing order for Customer 35 (count = 1)
+[01:05]                Waiter Y: Serving food to customer 34
+[01:07]   Waiter V: Placing order for Customer 36 (count = 1)
+[01:08]        Waiter W: Placing order for Customer 37 (count = 2)
+[01:09] Waiter U: Serving food to customer 35
+[01:12]   Waiter V: Serving food to customer 36
+[01:17]            Waiter X: Placing order for Customer 38 (count = 3)
+[01:19]        Waiter W: Serving food to customer 37
+[01:21]                Waiter Y: Placing order for Customer 39 (count = 1)
+[01:26] Waiter U: Placing order for Customer 40 (count = 1)
+[01:26]                Waiter Y: Serving food to customer 39
+[01:31]   Waiter V: Placing order for Customer 41 (count = 2)
+[01:31] Waiter U: Serving food to customer 40
+[01:32]            Waiter X: Serving food to customer 38
+[01:36]        Waiter W: Placing order for Customer 42 (count = 2)
+[01:41]   Waiter V: Serving food to customer 41
+[01:44]            Waiter X: Placing order for Customer 43 (count = 2)
+[01:46]        Waiter W: Serving food to customer 42
+[01:51]                Waiter Y: Placing order for Customer 44 (count = 1)
+[01:54]            Waiter X: Serving food to customer 43
+[01:56] Waiter U: Placing order for Customer 45 (count = 4)
+[01:56]                Waiter Y: Serving food to customer 44
+[02:00]   Waiter V: Placing order for Customer 46 (count = 1)
+[02:04]        Waiter W: Placing order for Customer 47 (count = 1)
+[02:05]   Waiter V: Serving food to customer 46
+[02:08]            Waiter X: Placing order for Customer 48 (count = 1)
+[02:09]                Waiter Y: Placing order for Customer 49 (count = 1)
+[02:10]        Waiter W: Serving food to customer 47
+[02:15]            Waiter X: Serving food to customer 48
+[02:16] Waiter U: Placing order for Customer 50 (count = 1)
+[02:16] Waiter U: Serving food to customer 45
+[02:17]   Waiter V: Placing order for Customer 51 (count = 2)
+[02:20]        Waiter W: Placing order for Customer 53 (count = 1)
+[02:20]                Waiter Y: Serving food to customer 49
+[02:21] Waiter U: Serving food to customer 50
+[02:26]            Waiter X: Placing order for Customer 55 (count = 1)
+[02:26]        Waiter W: Serving food to customer 53
+[02:30]   Waiter V: Serving food to customer 51
+[02:31]            Waiter X: Serving food to customer 55
+[02:35]                Waiter Y: Placing order for Customer 58 (count = 2)
+[02:42] Waiter U: Placing order for Customer 59 (count = 3)
+[02:45]                Waiter Y: Serving food to customer 58
+[02:49]   Waiter V: Placing order for Customer 60 (count = 1)
+[02:53]        Waiter W: Placing order for Customer 61 (count = 4)
+[02:54]   Waiter V: Serving food to customer 60
+[02:57] Waiter U: Serving food to customer 59
+[03:14]        Waiter W: Serving food to customer 61
+[03:14]        Waiter W leaving (no more customer to serve)
+[03:44] Waiter U leaving (no more customer to serve)
+[03:44]   Waiter V leaving (no more customer to serve)
+[03:44]            Waiter X leaving (no more customer to serve)
+[03:44]                Waiter Y leaving (no more customer to serve)
+$
